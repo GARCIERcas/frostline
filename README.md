@@ -2,7 +2,7 @@
 
 **[Играть в браузере](https://garciercas.github.io/frostline/)**
 
-Для запуска без интернета сохраните [dist/Frostline.html](dist/Frostline.html) и откройте его в Chrome или Edge с WebGL 2. Этот файл можно переносить отдельно. Локальный сервер для игры не нужен.
+Для запуска без интернета запустите [build.cmd](build.cmd) и откройте созданный файл `dist/Frostline.html` в Chrome или Edge с WebGL 2. Этот файл можно переносить отдельно. Локальный сервер для игры не нужен.
 
 GitHub Pages публикует `index.html` из ветки `gh-pages`. При обновлении сайта в эту ветку нужно положить новую сборку из `dist/Frostline.html` под именем `index.html`.
 
