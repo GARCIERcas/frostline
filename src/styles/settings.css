@@ -1,0 +1,231 @@
+.system {
+  border-left: 2px solid var(--ice);
+  padding: 3px 12px 4px;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.system b {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.system small {
+  display: block;
+  color: #bbc4ce;
+  margin-top: 3px;
+  font-size: 12px;
+}
+
+.panel:has(#adapter) {
+  width: min(498px,94vw);
+  padding: 27px 32px;
+}
+
+.panel:has(#adapter) h2 {
+  margin-bottom: 18px;
+}
+
+.panel:has(#adapter) .pair {
+  padding: 7px 0;
+}
+
+.panel:has(#adapter) .primary {
+  margin-top: 14px;
+}
+
+@media (max-width:500px) {
+  .panel:has(#adapter) {
+    padding: 20px;
+  }
+  .panel:has(#adapter) .pair {
+    font-size: 13px;
+  }
+  .panel select {
+    max-width: 58%;
+  }
+}
+
+.panel:has(#adapter) {
+  width: min(868px,95vw);
+  padding: 30px 35px 27px;
+  background: linear-gradient(145deg,#191b1ffb,#0d0e10fa);
+  border-color: #f8f2dc38;
+}
+
+.panel:has(#adapter) header {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin: 0 40px 30px 0;
+}
+
+.panel:has(#adapter) h2,.panel .system {
+  margin: 0;
+}
+
+.panel .system {
+  padding: 1px 15px;
+  border-color: #e7dfca85;
+}
+
+.settings-grid,.settings-end {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 38px;
+}
+
+.settings-grid h3 {
+  margin: 0 0 11px;
+  color: var(--ice);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .18em;
+}
+
+.panel:has(#adapter) .pair {
+  min-height: 44px;
+  font-size: 13px;
+  border-color: #feeed91b;
+  color: #e3e3e4;
+  line-height: 1.28;
+}
+
+.panel:has(#adapter) select,.panel:has(#adapter) input {
+  width: 47%;
+  margin: 0;
+}
+
+.panel select,.panel kbd {
+  background: #121315;
+  border-color: #e7dfca45;
+}
+
+.panel:has(#adapter) input {
+  height: 21px;
+}
+
+.panel:has(#adapter) select {
+  padding: 6px 8px;
+  min-width: 132px;
+  font-size: 12px;
+}
+
+.panel .footnote {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 44px;
+  color: #b9bbbe;
+  font-size: 12px;
+}
+
+.panel .footnote kbd {
+  display: grid;
+  padding: 3px 8px;
+}
+
+.settings-end {
+  align-items: center;
+  margin-top: 27px;
+}
+
+.panel :is(.settings-end #apply,.settings-end #about) {
+  margin: 0;
+  height: 46px;
+}
+
+.panel .settings-end button#about:not(#close):not(.primary) {
+  padding: 0;
+  justify-content: flex-start;
+  font-size: 12px;
+  color: #d4d6db;
+  margin: 0;
+}
+
+.panel .settings-end #about:before {
+  content: 'i';
+  width: 17px;
+  height: 17px;
+  text-align: center;
+  line-height: 18px;
+  border-radius: 20px;
+  border: 1px solid #e7dfca9e;
+  font: italic 600 14px Georgia;
+}
+
+@media(min-width:730px) and (max-height:620px) {
+  .panel:has(#adapter) {
+    padding: 21px 29px;
+  }
+  .panel:has(#adapter) header {
+    margin-bottom: 20px;
+  }
+  .panel:has(#adapter) .pair {
+    min-height: 36px;
+    padding: 4px 0;
+  }
+  .settings-end {
+    margin-top: 13px;
+  }
+}
+
+@media(max-width:729px) {
+  .panel:has(#adapter) {
+    max-width: 480px;
+    padding: 24px;
+  }
+  .panel:has(#adapter) header {
+    display: block;
+    margin: 0 0 21px;
+  }
+  .panel:has(#adapter) h2 {
+    margin-bottom: 18px;
+  }
+  .settings-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .settings-end {
+    gap: 9px;
+    margin-top: 14px;
+  }
+  .panel:has(#adapter) .pair {
+    min-height: 39px;
+  }
+}
+
+@media(max-width:360px) {
+  .panel:has(#adapter) {
+    padding: 15px;
+  }
+  .panel:has(#adapter) select {
+    min-width: 115px;
+  }
+}
+
+@media(max-width:420px) and (pointer:coarse) {
+  #tools {
+    gap: 4px;
+  }
+  #tools .icon {
+    width: 34px;
+    height: 34px;
+  }
+  #pads div {
+    gap: 5px;
+  }
+}
+
+@media(pointer:coarse) {
+  .footnote kbd {
+    display: none!important;
+  }
+  .footnote {
+    font-size: 0!important;
+  }
+  .footnote:after {
+    font-size: 12px;
+    content: 'Свет в салоне и дворники включаются на верхней панели.';
+  }
+}

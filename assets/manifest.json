@@ -1,0 +1,48 @@
+{
+  "out": "models/meshes.json",
+  "geometry": "models/geometry.bin.gz",
+  "img": {
+    "spruce": "textures/forest/spruce.webp",
+    "bark": "textures/forest/bark.webp",
+    "pine": "textures/forest/pine.webp",
+    "spruceLO": "textures/forest/spruceLO.webp",
+    "pineLO": "textures/forest/pineLO.webp",
+    "birch": "textures/forest/birch.jpg",
+    "fresh": "textures/snow/fresh.webp",
+    "ruts": "textures/snow/ruts.webp",
+    "rutsAO": "textures/snow/rutsAO.webp",
+    "drifts": "textures/snow/drifts.webp",
+    "m6_0": "textures/car/m6_0.png",
+    "m6_1": "textures/car/m6_1.png",
+    "m6_2": "textures/car/m6_2.webp",
+    "m6_3": "textures/car/m6_3.png",
+    "m6_4": "textures/car/m6_4.png",
+    "m6_5": "textures/car/m6_5.webp",
+    "m6_6": "textures/car/m6_6.png",
+    "m6_7": "textures/car/m6_7.png",
+    "m6_8": "textures/car/m6_8.png",
+    "groove": "textures/snow/groove.webp",
+    "twigs": "textures/forest/twigs.webp"
+  },
+  "motor": [
+    [
+      176,
+      "audio/motor/176.pcm"
+    ],
+    [
+      896,
+      "audio/motor/896.pcm"
+    ],
+    [
+      28,
+      "audio/motor/28.pcm"
+    ]
+  ],
+  "blade": "audio/wipers/blade.pcm",
+  "contact": [
+    "audio/contact/center.pcm",
+    "audio/contact/left.pcm",
+    "audio/contact/right.pcm"
+  ],
+  "skyVolume": "lighting/sky-volume.bin.gz"
+}

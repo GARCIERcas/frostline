@@ -1,0 +1,100 @@
+#hud {
+  background: linear-gradient(#04102088,transparent 19% 73%,#0209159c);
+}
+
+#race {
+  position: absolute;
+  top: var(--vert);
+  left: var(--edge);
+  width: clamp(190px,19vw,380px);
+}
+
+#race .row {
+  justify-content: space-between;
+}
+
+#race .num {
+  font-size: clamp(24px,2.4vw,48px);
+}
+
+#race .sub {
+  font-size: 11px;
+  color: var(--ice);
+}
+
+.track {
+  height: 3px;
+  background: #ffffff42;
+  margin-top: 12px;
+}
+
+.track div {
+  height: 100%;
+  background: var(--ice);
+  box-shadow: 0 0 12px #4cdfff;
+  width: 0;
+}
+
+#speed {
+  position: absolute;
+  bottom: var(--vert);
+  right: var(--edge);
+  text-align: right;
+}
+
+#speed .num {
+  font-size: clamp(60px,6.6vw,120px);
+  line-height: 1.15;
+}
+
+#speed .row {
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+#gear {
+  font: 24px O;
+  color: var(--ice);
+  border: 1px solid #b5f7ff66;
+  padding: 2px 12px;
+  transform: skew(-9deg);
+}
+
+#rev {
+  height: 8px;
+  transform: skew(-22deg);
+  mask-image: repeating-linear-gradient(90deg,#000 0px 7px,transparent 7px 10px);
+  width: clamp(140px,14vw,280px);
+  margin: 12px 0;
+}
+
+#rev div {
+  background: linear-gradient(90deg,var(--ice) 75%,#ff334d 85%);
+  width: 100%;
+  transform-origin: left;
+}
+
+#map {
+  position: absolute;
+  left: var(--edge);
+  bottom: var(--vert);
+  width: clamp(100px,12vw,200px);
+}
+
+#hint,#toast {
+  position: absolute;
+  bottom: var(--vert);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  color: #ecf7ff;
+  font-size: 12px;
+  text-shadow: 0 2px 4px #000;
+}
+
+#toast {
+  bottom: auto;
+  top: 18%;
+  font-size: 16px;
+  letter-spacing: .06em;
+}

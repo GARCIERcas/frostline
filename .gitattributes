@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+/Frostline.html -text
+/dist/Frostline.html -text
+*.gz binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.woff2 binary
+*.pcm binary

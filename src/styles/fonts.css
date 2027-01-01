@@ -1,0 +1,21 @@
+@font-face {
+  font-family: O;
+  src: url(fonts/o-cyrillic.woff2);
+  unicode-range: U+0400-052F;
+}
+
+@font-face {
+  font-family: O;
+  src: url(fonts/o-base.woff2);
+}
+
+@font-face {
+  font-family: M;
+  src: url(fonts/m-cyrillic.woff2);
+  unicode-range: U+0400-052F;
+}
+
+@font-face {
+  font-family: M;
+  src: url(fonts/m-base.woff2);
+}
